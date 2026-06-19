@@ -1,0 +1,131 @@
+/* Verdant Threads — sustainable apparel */
+:root{
+  --forest:#16352a;
+  --moss:#3f6b4f;
+  --sage:#9cb89e;
+  --cream:#f3efe6;
+  --bark:#2b2620;
+  --gold:#c9a24b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Georgia,'Times New Roman',serif;
+  color:var(--bark);
+  background:var(--cream);
+  line-height:1.6;
+}
+header.site{
+  background:var(--forest);
+  color:var(--cream);
+  padding:1.4rem 2rem .4rem;
+}
+header.site .brand{
+  font-size:2rem;
+  letter-spacing:.08em;
+  font-weight:bold;
+}
+header.site .brand span{color:var(--gold)}
+header.site .tag{
+  font-style:italic;
+  color:var(--sage);
+  font-size:.95rem;
+  margin-bottom:.8rem;
+}
+nav{
+  background:var(--moss);
+  display:flex;
+  flex-wrap:wrap;
+}
+nav a{
+  color:var(--cream);
+  text-decoration:none;
+  padding:.85rem 1.4rem;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:.9rem;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+}
+nav a:hover,nav a.active{
+  background:var(--forest);
+  color:var(--gold);
+}
+main{
+  max-width:980px;
+  margin:0 auto;
+  padding:2.4rem 2rem 3rem;
+}
+h1{
+  font-size:2.1rem;
+  color:var(--forest);
+  margin-bottom:.3rem;
+}
+.eyebrow{
+  font-family:Arial,Helvetica,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+  font-size:.72rem;
+  color:var(--moss);
+  margin-bottom:.6rem;
+}
+h2{
+  color:var(--moss);
+  margin:2rem 0 .7rem;
+  border-bottom:2px solid var(--sage);
+  padding-bottom:.3rem;
+}
+p{margin-bottom:1rem}
+a{color:var(--moss)}
+.hero{
+  border-radius:8px;
+  overflow:hidden;
+  margin-bottom:2rem;
+  position:relative;
+}
+.hero img{width:100%;height:340px;object-fit:cover;display:block}
+.hero .caption{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(transparent,rgba(22,53,42,.85));
+  color:var(--cream);padding:2.5rem 1.5rem 1.2rem;
+  font-size:1.3rem;font-style:italic;
+}
+ul.checks{list-style:none;margin-bottom:1rem}
+ul.checks li{padding-left:1.6rem;position:relative;margin-bottom:.5rem}
+ul.checks li:before{content:"\2766";color:var(--gold);position:absolute;left:0}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+  gap:1.6rem;
+}
+.card{
+  background:#fff;
+  border:1px solid var(--sage);
+  border-radius:8px;
+  overflow:hidden;
+}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card .body{padding:1rem}
+.card h3{color:var(--forest);margin-bottom:.3rem;font-size:1.15rem}
+.card .meta{font-family:Arial,sans-serif;font-size:.82rem;color:var(--moss)}
+.card .price{color:var(--gold);font-weight:bold;margin-top:.5rem;display:block}
+.offices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.6rem;margin-top:1rem}
+.office{background:#fff;border:1px solid var(--sage);border-radius:8px;padding:1.2rem}
+.office h3{color:var(--forest);margin-bottom:.5rem}
+iframe.map{width:100%;height:330px;border:0;border-radius:8px}
+.social{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.5rem;
+  font-family:Arial,sans-serif;text-decoration:none;color:var(--forest);font-weight:bold}
+.social svg{width:34px;height:34px}
+.sdg{
+  background:var(--forest);color:var(--cream);
+  border-radius:8px;padding:1.5rem;margin:2rem 0;
+  font-family:Arial,sans-serif;
+}
+.sdg strong{color:var(--gold)}
+footer.site{
+  background:var(--bark);color:var(--sage);
+  text-align:center;padding:1.4rem;font-family:Arial,sans-serif;font-size:.82rem;
+}
+@media(max-width:600px){
+  header.site .brand{font-size:1.5rem}
+  .hero img{height:220px}
+}
